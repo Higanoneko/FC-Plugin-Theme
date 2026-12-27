@@ -1,18 +1,15 @@
 {
-  "format_version": 1,
-  "data_version": 2,
+  "format_version": 2,
   "id": "starter",
   "name": "极简入门主题",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "author": "FurryCons 插件示例",
   "compatibility": {
-    "plugin_min": "0.4.0",
+    "plugin_min": "0.7.0",
     "plugin_max_exclusive": "1.0.0"
   },
-  "templates": {
-    "list": "list.html",
-    "detail": "detail.html"
-  },
+  "styles": ["style.css"],
+  "appearance": { "icons": "line" },
   "layouts": ["compact"],
   "palette": { "detail": "cover" },
   "colors": {

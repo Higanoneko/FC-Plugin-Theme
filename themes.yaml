@@ -4,20 +4,20 @@ themes:
 - id: liquidglass
   name: Apple Liquid Glass
   author: higan
-  version: 1.4.0
-  url: https://github.com/Higanoneko/FEC-Plugin-Theme-LiquidGlass/releases/download/v1.4.0/furrycons-theme-liquidglass-v1.4.0.zip
-  sha256: f88dc4451935d44b8514351bb1ef32dcac3777a61c4619dcd7388a35538bd832
+  version: 2.0.0
+  url: https://github.com/Higanoneko/FEC-Plugin-Theme-LiquidGlass/releases/download/v2.0.0/furrycons-theme-liquidglass-v2.0.0.zip
+  sha256: 8f2b4f7310d08de6f7516785c52a0920bc7e50459f2b38703006ca0621a473a8
   compatibility:
-    plugin_min: 0.4.0
+    plugin_min: 0.7.0
     plugin_max_exclusive: 1.0.0
   description: 半透明的玻璃卡片、柔和的海报延展与轻量标签，提供浅色和深色模式。
 - id: material
   name: Google Material You
   author: higan
-  version: 1.4.0
-  url: https://github.com/Higanoneko/FEC-Plugin-Theme-Material/releases/download/v1.4.0/furrycons-theme-material-v1.4.0.zip
-  sha256: c6b199a2870f321d70285153c315df546a286dfd501ed1a0acc9829dd39e4d2e
+  version: 2.0.0
+  url: https://github.com/Higanoneko/FEC-Plugin-Theme-Material/releases/download/v2.0.0/furrycons-theme-material-v2.0.0.zip
+  sha256: b6f03065bbd449985426a847f4a505f53dab2f6e976212097140f8545cd00a26
   compatibility:
-    plugin_min: 0.4.0
+    plugin_min: 0.7.0
     plugin_max_exclusive: 1.0.0
   description: 默认蓝色，详情随封面取色。低饱和度或缺少封面时沿用管理员设置的主色。

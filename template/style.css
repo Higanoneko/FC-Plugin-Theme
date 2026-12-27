@@ -1,0 +1,161 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 42px 48px;
+  background: var(--background);
+  color: var(--text);
+  font: 25px/1.55 FurryCons, sans-serif;
+  overflow-wrap: anywhere;
+}
+h1, h2, p { margin: 0; }
+h1, h2 { line-height: 1.3; text-wrap: balance; }
+h1 { font-size: 50px; }
+h2 { margin: 6px 0 12px; font-size: 38px; }
+
+/* 斜线标记主标题。 */
+.query-info, .headline, .meta, .introduction-label, .source-panel {
+  display: flex;
+  align-items: center;
+  gap: 8px 18px;
+  flex-wrap: wrap;
+}
+.query-info { justify-content: space-between; flex-wrap: nowrap; }
+.scope { min-width: 0; }
+.mark { width: 1.3em; color: var(--accent); }
+h1::before {
+  content: "";
+  display: inline-block;
+  width: .14em;
+  height: .8em;
+  margin: 0 .4em 0 .15em;
+  border-inline: .18em solid var(--accent);
+  transform: skew(-18deg);
+}
+.query-range, .page-heading h1 { margin-top: 12px; }
+.page-number { white-space: nowrap; }
+.page-number strong { font-size: 42px; }
+.page-number strong, .event-number, .tag, .section-eyebrow { color: var(--accent); }
+.total, .query-range, .abbreviation, .venue, .field-label, .intro-type,
+.separator, .organizer, .source-note, .source-panel { color: var(--muted); }
+
+/* 区块靠分隔线区分，行高随内容自然增长。 */
+.event-list, .event-summary { margin: 26px 0; box-shadow: 0 -4px var(--accent); }
+.event-card, .event-summary {
+  --fade: 61%;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: 254px;
+  background: var(--surface);
+}
+.event-list { display: grid; gap: 2px; background: var(--outline); }
+.card-info, .summary-copy { width: 63%; padding: 26px 0 26px 30px; }
+.meta { font-size: 23px; }
+.event-number { font-size: 32px; font-weight: bold; }
+.tag { font-size: 22px; font-weight: bold; }
+.tag::before {
+  content: "";
+  display: inline-block;
+  width: .4em;
+  height: .4em;
+  margin: 0 .36em .14em 0;
+  border-radius: 50%;
+  background: currentColor;
+}
+.note, .status-postponed, .status-cancelled { color: var(--note); }
+.event-fields { display: grid; gap: 6px; font-size: 24px; }
+.field, .hints {
+  display: grid;
+  grid-template-columns: 1.15em minmax(0, 1fr);
+  gap: 12px;
+}
+.icon, .hints svg, .page-number svg, .introduction-label svg {
+  width: 100%;
+  margin-top: .2em;
+  color: var(--accent);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.introduction-label svg, .page-number svg { width: 1.1em; margin: 0; vertical-align: -.18em; }
+.dates, .organizer { display: flex; gap: 0 .45em; align-items: center; }
+.dates { flex-wrap: wrap; font-variant-numeric: tabular-nums; }
+.separator { font-size: .85em; }
+.card-info .venue { margin-left: .55em; }
+.organizer > * { min-width: 0; }
+.organizer img { flex: none; object-fit: contain; border-radius: 8px; }
+.brand-mark {
+  width: 1em;
+  height: 1em;
+  margin-right: .3em;
+  vertical-align: -.13em;
+  object-fit: contain;
+}
+.card-info .organizer { font-size: 21px; margin-top: 10px; }
+
+/* 右图随卡片等高，柔化层把三段边色延伸到文字下方。 */
+.poster-frame {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  container-type: size;
+  overflow: hidden;
+  background: linear-gradient(
+    var(--poster-edge-top, var(--surface)),
+    var(--poster-edge-middle, var(--surface)),
+    var(--poster-edge-bottom, var(--surface))
+  );
+  mask-image: linear-gradient(to right, rgb(0 0 0 / 10%) var(--fade), #000 calc(var(--fade) + 21%));
+}
+.poster-image, .poster-blur {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: auto;
+  max-width: none;
+}
+.poster-soft-layer {
+  position: absolute;
+  inset: 0;
+  background: inherit;
+  filter: blur(16px);
+  --edge: calc(100% - 100cqh * var(--poster-ratio, 1));
+  mask-image: linear-gradient(to right,
+    black max(var(--fade), var(--edge)),
+    transparent max(calc(var(--fade) + 14%), calc(var(--edge) + 8%)));
+}
+.poster-frame.no-poster {
+  left: auto;
+  width: 29%;
+  background: none;
+  mask-image: none;
+}
+.poster-placeholder {
+  height: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 12px;
+  padding: 12px;
+  font-size: 21px;
+  text-align: center;
+  color: var(--muted);
+}
+.poster-placeholder svg { width: 62px; height: 62px; color: var(--accent); }
+
+/* 详情和页脚 */
+.page-heading .meta { margin-top: 10px; }
+.event-summary { --fade: 53%; min-height: 420px; }
+.summary-copy { width: 55%; display: grid; gap: 22px; font-size: 26px; }
+.field-label, .intro-type { font-size: 21px; }
+.section-eyebrow { font-weight: bold; }
+.introduction-label { font-size: 32px; gap: 12px; margin-bottom: 16px; }
+.intro, .hints p { white-space: pre-wrap; line-height: 1.7; }
+.intro { font-size: 28px; }
+.hints p + p { margin-top: 6px; }
+.source-note, .source-panel { font-size: 21px; margin-top: 24px; }
+.source-panel { justify-content: space-between; border-top: 2px solid var(--outline); padding-top: 18px; }

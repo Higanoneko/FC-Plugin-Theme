@@ -1,42 +1,30 @@
-# 分享你的主题
+# 向 FurryCons 主题商店投稿
 
-主题作者维护自己的源码和发行包。在这里提交索引记录，就能让机器人管理者发现、试览并安装你的设计。
+## 准备作品
 
-## 1. 确定标识并测试
+从[设计器与四套样式](https://github.com/Higanoneko/FEC-Plugin-Theme/releases/tag/v0.7.0)或 [template/](template/) 起步，参照[设计指南](docs/authoring.md)修改。用自己的主题 ID 和作者名。展会数据、图标、海报与说明均由插件生成。
 
-- 新主题使用独立的 `id`，以小写英文字母开头，限 1–64 个小写字母、数字、下划线和连字符。更新时保留标识与作者，增加三段式版本号。
-- 使用[开发包](https://github.com/Higanoneko/FEC-Plugin-Theme/releases)里的 `new` 创建主题，或复制 [template](template/) 后修改清单。用 `check` 试导入，分别测试长标题、缺图、延期活动、浅色与深色。建议打开生成的 PNG 看一遍。
-- 主题包只包含清单、HTML、CSS、字体、图片等展示资源。不要加入脚本、外部网络依赖、聊天记录、配置备份或密钥。请确保你有权分享资产，说明字体与图像来源。
+- 列表和详情要能读清长标题、地点、编号、日期与提示。检查浅色、深色和缺图状态。
+- ZIP 根目录只放 `theme.json` 和 `styles` 列出的 CSS。不要加入 HTML、模板、外链、可执行文件或资料。
+- 把预览放在自己的仓库或投稿说明中，使用离线示例，避免含真实聊天、令牌与个人资料。
+- 请确认你有权分享作品。保留来源说明，避免借用其他作者的名字或标识。
 
-## 2. 发布有版本号的 ZIP
+## 发布和收录
 
-在开发包根目录运行以下示例。按实际情况替换目录名和版本。
+将 ZIP 上传至你自己仓库某个固定版本的 Release。下载刚发布的附件，用 PowerShell 计算摘要。
 
-```sh
-uv run --no-dev python scripts/theme_dev.py pack moon dist/moon-v1.0.0.zip
-uv run --no-dev python scripts/theme_dev.py check dist/moon-v1.0.0.zip
-uv run --no-dev python scripts/theme_dev.py preview dist/moon-v1.0.0.zip previews --mode dark --sample-cover "#6a79dd"
+```powershell
+(Get-FileHash -Algorithm SHA256 -LiteralPath ./my-theme-1.0.0.zip).Hash.ToLowerInvariant()
 ```
 
-将生成的 ZIP 作为自己仓库的 Release 附件上传。使用无需登录的 HTTPS 固定版本下载地址。安装器需要在 ZIP 根目录直接读到 `theme.json`。GitHub 自动生成的源码归档多一层目录，不能直接用来安装。
+向 [themes.yaml](themes.yaml) 提交只改自己条目的拉取请求。索引格式和商店名称保持原样。在 `themes` 下追加一项，参照已有条目核对下表。
 
-同一版本的文件内容保持不变。修订模板、清单、资源或重新打包导致摘要变化时，增加版本号再发布。维护仓库入口稳定有助于已安装的主题继续升级。
+| 键 | 核对内容 |
+| --- | --- |
+| `id`、`name`、`author`、`version` | 与作品声明逐字一致。版本使用三段数字 |
+| `url` | 公开、无凭据、固定版本的 HTTPS 附件直链。不要填仓库首页、latest、Source code 或代理地址 |
+| `sha256` | 实际附件的 64 位小写十六进制 SHA-256 |
+| `compatibility` | 与作品声明一致，格式 2 的最低插件版本为 0.7.0 |
+| `description` | 简短说明视觉特点和适用场景 |
 
-## 3. 更新索引
-
-Fork 并克隆本仓库，将它与解压的开发包目录并排放置。以下命令从开发包根目录运行。请将示例中的 `OWNER`、仓库名、版本、文件名和简介替换成你已发布的内容。
-
-```sh
-uv run --no-dev python scripts/theme_dev.py index dist/moon-v1.0.0.zip ../FEC-Plugin-Theme/themes.yaml --url "https://github.com/OWNER/moon/releases/download/v1.0.0/moon-v1.0.0.zip" --description "靛蓝月色与留白，适合夜间群聊。"
-uv run --no-dev python scripts/theme_dev.py verify-index ../FEC-Plugin-Theme/themes.yaml dist/moon-v1.0.0.zip
-```
-
-`index` 会从同一份 ZIP 提取名称、版本、作者、兼容区间和 SHA-256，保留其他作者的条目。`verify-index` 只读，省略 ZIP 时只检查 YAML 契约。可传入多个本地 ZIP 核对指定的条目。两条命令都不会替你发布文件或访问下载地址。
-
-## 4. 提交 Pull Request
-
-1. 检查变更仅涉及你的条目，每个标识只保留一个版本。
-2. 在 PR 中附上源码仓库、版本固定的 Release、浅色与深色预览、兼容范围、素材来源和变更说明。
-3. 维护者从无登录环境重新下载对应 ZIP，校验摘要与清单，在临时主题目录试导入、渲染、检查布局与来源后合并。若新版本更换发布者或下载来源，请说明迁移原因。
-
-如果你只希望维护私有的主题清单，可以复制 [空白索引](examples/themes.yaml)，修改名称后对自己的文件使用相同命令。管理员可从本地文件载入。
+在拉取请求里附上源码链接、版本、预览与试用结果。更新时保持相同 ID、作者与发布来源，递增版本、发布新 ZIP、更新 URL 和摘要。请保留此前的附件。管理者可以先将候选 YAML 载入本地，再用试览检查效果，无须改变默认主题。
