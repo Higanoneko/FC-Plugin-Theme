@@ -10,10 +10,10 @@
 
 | 作品 | 特点 | 版本 |
 | --- | --- | --- |
-| [Apple Liquid Glass](https://github.com/Higanoneko/FEC-Plugin-Theme-LiquidGlass) | 玻璃卡片、柔和的海报过渡与半透明标签 | [2.0.1](https://github.com/Higanoneko/FEC-Plugin-Theme-LiquidGlass/releases/tag/v2.0.1) |
-| [Google Material You](https://github.com/Higanoneko/FEC-Plugin-Theme-Material) | 默认蓝色，详情从封面生成配色 | [2.0.1](https://github.com/Higanoneko/FEC-Plugin-Theme-Material/releases/tag/v2.0.1) |
+| [Apple Liquid Glass](https://github.com/Higanoneko/FEC-Plugin-Theme-LiquidGlass) | 玻璃卡片、柔和的海报过渡与半透明标签 | [2.0.2](https://github.com/Higanoneko/FEC-Plugin-Theme-LiquidGlass/releases/tag/v2.0.2) |
+| [Google Material You](https://github.com/Higanoneko/FEC-Plugin-Theme-Material) | 默认蓝色，详情从封面生成配色 | [2.0.2](https://github.com/Higanoneko/FEC-Plugin-Theme-Material/releases/tag/v2.0.2) |
 
-这两款主题从插件 v0.7.0 起内置，推荐搭配 v0.10.1 或更新版本使用字形校准。需要独立更新时，机器人管理者打开「FurryCons 快速配置 → 主题 → 主题仓库 → 来源与加速」，点「填入官方索引」并刷新，或使用下面的地址。
+FurryCons v0.10.1 内置这两款主题，默认使用 Material You。需要独立更新时，机器人管理者打开「FurryCons 快速配置 → 主题 → 主题仓库 → 来源与加速」，点「填入官方索引」并刷新，或使用下面的地址。
 
 ```text
 https://github.com/Higanoneko/FEC-Plugin-Theme/blob/main/themes.yaml
@@ -37,5 +37,3 @@ https://github.com/Higanoneko/FEC-Plugin-Theme/blob/main/themes.yaml
 ## 维护自己的索引
 
 复制[空白索引](examples/themes.yaml)，参照 [themes.yaml](themes.yaml) 一项一项添加作品。索引格式为 1，主题包格式为 2。ZIP 下载地址须指向固定版本、使用原始 HTTPS 链接，摘要来自实际下载的文件。商店只在管理员手动刷新后读取新索引。
-
-v0.7.0 以前的插件可使用[历史索引](https://github.com/Higanoneko/FEC-Plugin-Theme/blob/v0.6.1/themes.yaml)和各主题 v1.4.0 的旧版附件。升级后请切换到当前索引。
