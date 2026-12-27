@@ -25,7 +25,7 @@ https://github.com/Higanoneko/FEC-Plugin-Theme/blob/main/themes.yaml
 
 ## 制作第一个主题
 
-下载 [furrycons-theme-kit-v0.6.0.zip](https://github.com/Higanoneko/FEC-Plugin-Theme/releases/download/v0.6.0/furrycons-theme-kit-v0.6.0.zip)，解压后进入 `furrycons-theme-kit`。准备 Python 3.12 或更高版本与 uv。首次安装依赖和 Chromium 需联网，之后可离线开发，无需机器人和 API Key。
+下载 [furrycons-theme-kit-v0.6.1.zip](https://github.com/Higanoneko/FEC-Plugin-Theme/releases/download/v0.6.1/furrycons-theme-kit-v0.6.1.zip)，解压后进入 `furrycons-theme-kit`。准备 Python 3.12 或更高版本与 uv。首次安装依赖和 Chromium 需联网，之后可离线开发，无需机器人和 API Key。
 
 ```sh
 uv sync --locked --no-dev
