@@ -1,12 +1,12 @@
 format_version: 1
-name: FEC Plugin Themes
+name: FC Plugin Themes
 themes:
 - id: liquidglass
   name: Apple Liquid Glass
   author: Higanoneko
-  version: 2.1.2
-  url: https://github.com/Higanoneko/FEC-Plugin-Theme-LiquidGlass/releases/download/v2.1.2/furrycons-theme-liquidglass-v2.1.2.zip
-  sha256: 3b51456e367d4d82d038e015eee9bccdf10a2f49fcac4ac84b688dcf8dedde06
+  version: 1.0.0
+  url: https://github.com/Higanoneko/FC-Plugin-Theme-LiquidGlass/releases/download/v1.0.0/furrycons-theme-liquidglass-v1.0.0.zip
+  sha256: e54d305b5ff77c974241ff2b0f15c9748f783056a66086823feaba5dfd4953e6
   compatibility:
     plugin_min: 0.11.0
     plugin_max_exclusive: 2.0.0
@@ -14,9 +14,9 @@ themes:
 - id: material
   name: Google Material You
   author: Higanoneko
-  version: 2.1.2
-  url: https://github.com/Higanoneko/FEC-Plugin-Theme-Material/releases/download/v2.1.2/furrycons-theme-material-v2.1.2.zip
-  sha256: c20b565253e0d04bb25ab7c0d1acfe3397e0c6f1915db2261ae8cc87a4d3d369
+  version: 1.0.0
+  url: https://github.com/Higanoneko/FC-Plugin-Theme-Material/releases/download/v1.0.0/furrycons-theme-material-v1.0.0.zip
+  sha256: 5dd399f832460e50736ca8e5e94332269a1c4a36de96881d4e9fa5bdf78769fe
   compatibility:
     plugin_min: 0.11.0
     plugin_max_exclusive: 2.0.0

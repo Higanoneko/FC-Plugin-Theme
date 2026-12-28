@@ -1,10 +1,10 @@
-# FurryCons 主题商店
+# FC-Plugin-Theme · FurryCons 主题商店
 
 作者 **Higanoneko**
 
-为 [AstrBot FurryCons 展会图片插件](https://github.com/Higanoneko/astrbot_plugin_furrycons)挑选或设计外观。插件统一生成展会内容。作者只需要处理排版、色彩和视觉细节。
+为 [FurryCons 兽展查询插件](https://github.com/Higanoneko/astrbot_plugin_furrycons)挑选或设计外观。插件统一生成展会内容。作者只需要处理排版、色彩和视觉细节。
 
-**[轻量版设计器](https://github.com/Higanoneko/FEC-Plugin-Theme/releases/download/v1.0.1/furrycons-theme-studio-v1.0.1.html)** · [完整版设计器](https://github.com/Higanoneko/FEC-Plugin-Theme/releases/download/v1.0.1/furrycons-theme-studio-full-v1.0.1.zip) · [四套设计起点](https://github.com/Higanoneko/FEC-Plugin-Theme/releases/download/v1.0.1/furrycons-theme-kit-v1.0.1.zip) · [样式指南](docs/authoring.md) · [投稿](CONTRIBUTING.md)
+**[轻量版设计器](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/v1.0.2/furrycons-theme-studio-v1.0.2.html)** · [完整版设计器](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/v1.0.2/furrycons-theme-studio-full-v1.0.2.zip) · [四套设计起点](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/v1.0.2/furrycons-theme-kit-v1.0.2.zip) · [样式指南](docs/authoring.md) · [投稿](CONTRIBUTING.md)
 
 [![离线设计器中的列表预览与 CSS 编辑区](docs/studio.png)](docs/studio.png)
 
@@ -12,18 +12,20 @@
 
 | 作品 | 特点 | 版本 |
 | --- | --- | --- |
-| [Apple Liquid Glass](https://github.com/Higanoneko/FEC-Plugin-Theme-LiquidGlass) | 玻璃卡片、柔和的海报过渡与半透明标签 | [2.1.2](https://github.com/Higanoneko/FEC-Plugin-Theme-LiquidGlass/releases/tag/v2.1.2) |
-| [Google Material You](https://github.com/Higanoneko/FEC-Plugin-Theme-Material) | 默认蓝色，详情从封面生成配色 | [2.1.2](https://github.com/Higanoneko/FEC-Plugin-Theme-Material/releases/tag/v2.1.2) |
+| [Apple Liquid Glass](https://github.com/Higanoneko/FC-Plugin-Theme-LiquidGlass) | 玻璃卡片、柔和的海报过渡与半透明标签 | [1.0.0](https://github.com/Higanoneko/FC-Plugin-Theme-LiquidGlass/releases/tag/v1.0.0) |
+| [Google Material You](https://github.com/Higanoneko/FC-Plugin-Theme-Material) | 默认蓝色，详情从封面生成配色 | [1.0.0](https://github.com/Higanoneko/FC-Plugin-Theme-Material/releases/tag/v1.0.0) |
 
-[兽展日历 FurryCons](https://github.com/Higanoneko/astrbot_plugin_furrycons) v1.0.0 内置这两款主题，默认使用 Material You。需要独立更新时，机器人管理者打开「快速配置 → 主题 → 主题仓库 → 来源与加速」，点「填入官方索引」并刷新，或使用下面的地址。
+[FurryCons 兽展查询插件](https://github.com/Higanoneko/astrbot_plugin_furrycons) v1.0.0 内置这两款主题，默认使用 Material You。需要独立更新时，机器人管理者打开「快速配置 → 主题 → 主题仓库 → 来源与加速」，点「填入官方索引」并刷新，或使用下面的地址。
 
 ```text
-https://github.com/Higanoneko/FEC-Plugin-Theme/blob/main/themes.yaml
+https://github.com/Higanoneko/FC-Plugin-Theme/blob/main/themes.yaml
 ```
 
 也可以下载 [themes.yaml](themes.yaml) 后从本地载入。选中作品，试览列表和详情，确认后安装。设置默认主题是单独的操作。安装包只使用主题 Release 的 ZIP 附件。
 
 若需要加速 GitHub 下载，在单独的加速栏填写 `https://v4.gh-proxy.org` 这样的前缀。程序会拼出 `https://v4.gh-proxy.org/https://github.com/…`。允许 HTTP 或 HTTPS，推荐可验证的 HTTPS 服务。不使用加速时留空。请勿在地址中填写凭据。
+
+插件 1.0.0 已内置两套正式版 1.0.0 主题。开发期安装过独立副本时，可以直接选用内置主题，无需覆盖旧文件。
 
 ## 做自己的设计
 
