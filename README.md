@@ -4,7 +4,7 @@
 
 为 [FurryCons 兽聚查询插件](https://github.com/Higanoneko/astrbot_plugin_furrycons)挑选或设计外观。插件统一生成展会内容。作者只需要处理排版、色彩和视觉细节。
 
-**[轻量版设计器](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/v1.0.3/furrycons-theme-studio-v1.0.3.html)** · [完整版设计器](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/v1.0.3/furrycons-theme-studio-full-v1.0.3.zip) · [四套设计起点](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/v1.0.3/furrycons-theme-kit-v1.0.3.zip) · [样式指南](docs/authoring.md) · [投稿](CONTRIBUTING.md)
+**[轻量版设计器](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/1.0.0/furrycons-theme-studio-v1.0.0.html)** · [完整版设计器](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/1.0.0/furrycons-theme-studio-full-v1.0.0.zip) · [四套设计起点](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/1.0.0/furrycons-theme-kit-v1.0.0.zip) · [样式指南](docs/authoring.md) · [投稿](CONTRIBUTING.md)
 
 [![离线设计器中的列表预览与 CSS 编辑区](docs/studio.png)](docs/studio.png)
 
