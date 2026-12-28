@@ -2,7 +2,7 @@
 
 ## 准备作品
 
-从[设计器与四套样式](https://github.com/Higanoneko/FEC-Plugin-Theme/releases/tag/v0.10.1)或 [template/](template/) 起步，参照[设计指南](docs/authoring.md)修改。用自己的主题 ID 和作者名。展会数据、图标、海报与说明均由插件生成。
+从[设计器与四套样式](https://github.com/Higanoneko/FEC-Plugin-Theme/releases/tag/v1.0.0)或 [template/](template/) 起步，参照[设计指南](docs/authoring.md)修改。用自己的主题 ID 和作者名。展会数据、图标、海报与说明均由插件生成。
 
 - 列表和详情要能读清长标题、地点、编号、日期与提示。检查浅色、深色、缺图和长账号的换行。选择双列时请确认横向预览中的两列都能读清。
 - ZIP 根目录只放 `theme.json` 和 `styles` 列出的 CSS。不要加入 HTML、模板、外链、可执行文件或资料。

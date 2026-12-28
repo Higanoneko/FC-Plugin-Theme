@@ -1,3 +1,7 @@
+# 把本文件复制到自己的仓库并修改名称。空索引可以直接在网页中载入。
+# 收录主题时运行下面的命令，先替换 ZIP 和公开下载地址。
+# python scripts/theme_dev.py index dist/moon.zip themes.yaml --url https://example.org/themes/moon.zip
+# 工具从包中读取名称、作者、版本和兼容范围，计算 SHA-256，保存时会移除注释。
 format_version: 1
-name: 我的主题仓库
+name: 我的兽展主题仓库
 themes: []
