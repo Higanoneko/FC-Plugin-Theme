@@ -1,14 +1,14 @@
-# 只用 CSS 设计FurryCons 兽展查询插件 主题
+# 只用 CSS 为 FurryCons 兽聚查询插件设计主题
 
 展会内容由插件填写。主办方、联系方式、展会日期、编号、地点、状态、海报、缺图提示、交互说明和数据来源由插件按实际情况显示。你可以专注于布局、配色和文字层级。
 
 ## 第一次设计
 
-1. 在[工具发布页](https://github.com/Higanoneko/FC-Plugin-Theme/releases/tag/v1.0.2)选择离线设计器。[完整版](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/v1.0.2/furrycons-theme-studio-full-v1.0.2.zip)解压后用浏览器打开 `index.html`，可对比 MiSans VF 和系统字体。轻量版 `furrycons-theme-studio-v1.0.2.html` 直接打开，使用本机字体。两者均可断网使用。
+1. 在[工具发布页](https://github.com/Higanoneko/FC-Plugin-Theme/releases/tag/v1.0.3)选择离线设计器。[完整版](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/v1.0.3/furrycons-theme-studio-full-v1.0.3.zip)解压后用浏览器打开 `index.html`，可对比 MiSans VF 和系统字体。轻量版 `furrycons-theme-studio-v1.0.3.html` 直接打开，使用本机字体。两者均可断网使用。
 2. 选择一个设计起点。初学者可以从「极简入门主题」开始，「爪印旅票」演示了票纸、邮戳和边缘装饰。Liquid Glass 和 Material You 展示两种完整的视觉风格。
 3. 修改主色。试着把下面几行追加到 CSS 末尾，再切换列表、详情、浅色和深色。详情若开启封面取色，主色会跟随预览封面。
 4. 给作品取一个名称和独立的主题 ID，署名后导出主题包。版本写成 `1.0.0` 这样的三段数字。后续发布保持 ID 和作者不变，递增版本。
-5. 由机器人管理者在「FurryCons 兽展查询插件 → 主题外观 → 已安装 → 本地主题包」导入导出的 ZIP。挑选长标题、缺图和跨页的列表试览，确认后再设置默认主题。
+5. 由机器人管理者在「FurryCons 兽聚查询插件 → 主题外观 → 已安装 → 本地主题包」导入导出的 ZIP。挑选长标题、缺图和跨页的列表试览，确认后再设置默认主题。
 
 ```css
 .event-card {
@@ -29,7 +29,7 @@
 
 设计器导出的 ZIP 根目录只有 `theme.json` 和 `style.css`。前者记录作品信息、加载顺序和外观选项，由设计器生成。后者是你的设计。不要把说明文档、设计器、截图或整个仓库压进主题 ZIP。
 
-同一发布页的开发包 `furrycons-theme-kit-v1.0.2.zip` 包含入门说明和四套可编辑样式。若无对应附件，可从插件 1.0.0 的 Git 源码根目录运行 `uv run python scripts/build_theme_kit.py` 和 `uv run python scripts/build_theme_studio.py`，在 `dist/` 中取得开发包和设计器。解压后可在任意文本编辑器中打开。两套完整设计按用途拆分为多个 CSS 文件，按各自的 `styles` 顺序加载。设计器会将同一套设计合并为单个 CSS 文件导出。
+同一发布页的开发包 `furrycons-theme-kit-v1.0.3.zip` 包含入门说明和四套可编辑样式。若无对应附件，可从插件 1.0.0 的 Git 源码根目录运行 `uv run python scripts/build_theme_kit.py` 和 `uv run python scripts/build_theme_studio.py`，在 `dist/` 中取得开发包和设计器。解压后可在任意文本编辑器中打开。两套完整设计按用途拆分为多个 CSS 文件，按各自的 `styles` 顺序加载。设计器会将同一套设计合并为单个 CSS 文件导出。
 
 | 目录 | 设计要点 | 主题版本 | 插件范围 |
 | --- | --- | --- | --- |

@@ -2,9 +2,9 @@
 
 作者 **Higanoneko**
 
-为 [FurryCons 兽展查询插件](https://github.com/Higanoneko/astrbot_plugin_furrycons)挑选或设计外观。插件统一生成展会内容。作者只需要处理排版、色彩和视觉细节。
+为 [FurryCons 兽聚查询插件](https://github.com/Higanoneko/astrbot_plugin_furrycons)挑选或设计外观。插件统一生成展会内容。作者只需要处理排版、色彩和视觉细节。
 
-**[轻量版设计器](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/v1.0.2/furrycons-theme-studio-v1.0.2.html)** · [完整版设计器](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/v1.0.2/furrycons-theme-studio-full-v1.0.2.zip) · [四套设计起点](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/v1.0.2/furrycons-theme-kit-v1.0.2.zip) · [样式指南](docs/authoring.md) · [投稿](CONTRIBUTING.md)
+**[轻量版设计器](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/v1.0.3/furrycons-theme-studio-v1.0.3.html)** · [完整版设计器](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/v1.0.3/furrycons-theme-studio-full-v1.0.3.zip) · [四套设计起点](https://github.com/Higanoneko/FC-Plugin-Theme/releases/download/v1.0.3/furrycons-theme-kit-v1.0.3.zip) · [样式指南](docs/authoring.md) · [投稿](CONTRIBUTING.md)
 
 [![离线设计器中的列表预览与 CSS 编辑区](docs/studio.png)](docs/studio.png)
 
@@ -15,7 +15,7 @@
 | [Apple Liquid Glass](https://github.com/Higanoneko/FC-Plugin-Theme-LiquidGlass) | 玻璃卡片、柔和的海报过渡与半透明标签 | [1.0.0](https://github.com/Higanoneko/FC-Plugin-Theme-LiquidGlass/releases/tag/v1.0.0) |
 | [Google Material You](https://github.com/Higanoneko/FC-Plugin-Theme-Material) | 默认蓝色，详情从封面生成配色 | [1.0.0](https://github.com/Higanoneko/FC-Plugin-Theme-Material/releases/tag/v1.0.0) |
 
-[FurryCons 兽展查询插件](https://github.com/Higanoneko/astrbot_plugin_furrycons) v1.0.0 内置这两款主题，默认使用 Material You。需要独立更新时，机器人管理者打开「快速配置 → 主题 → 主题仓库 → 来源与加速」，点「填入官方索引」并刷新，或使用下面的地址。
+[FurryCons 兽聚查询插件](https://github.com/Higanoneko/astrbot_plugin_furrycons) v1.0.0 内置这两款主题，默认使用 Material You。需要独立更新时，机器人管理者打开「快速配置 → 主题 → 主题仓库 → 来源与加速」，点「填入官方索引」并刷新，或使用下面的地址。
 
 ```text
 https://github.com/Higanoneko/FC-Plugin-Theme/blob/main/themes.yaml
