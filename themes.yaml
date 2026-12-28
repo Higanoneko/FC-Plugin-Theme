@@ -3,20 +3,20 @@ name: FEC Plugin Themes
 themes:
 - id: liquidglass
   name: Apple Liquid Glass
-  author: higan
-  version: 2.1.1
-  url: https://github.com/Higanoneko/FEC-Plugin-Theme-LiquidGlass/releases/download/v2.1.1/furrycons-theme-liquidglass-v2.1.1.zip
-  sha256: 91fc4f54d9aaccf14a6886959c6cd785a8bb9f535cc768307b48affd2a4fe63b
+  author: Higanoneko
+  version: 2.1.2
+  url: https://github.com/Higanoneko/FEC-Plugin-Theme-LiquidGlass/releases/download/v2.1.2/furrycons-theme-liquidglass-v2.1.2.zip
+  sha256: 3b51456e367d4d82d038e015eee9bccdf10a2f49fcac4ac84b688dcf8dedde06
   compatibility:
     plugin_min: 0.11.0
     plugin_max_exclusive: 2.0.0
   description: 半透明的玻璃卡片、柔和的海报延展与轻量标签，提供浅色和深色模式。
 - id: material
   name: Google Material You
-  author: higan
-  version: 2.1.1
-  url: https://github.com/Higanoneko/FEC-Plugin-Theme-Material/releases/download/v2.1.1/furrycons-theme-material-v2.1.1.zip
-  sha256: 8c7af4dc74f61a8896228680001df13509157e3a79051494f505e5b479625716
+  author: Higanoneko
+  version: 2.1.2
+  url: https://github.com/Higanoneko/FEC-Plugin-Theme-Material/releases/download/v2.1.2/furrycons-theme-material-v2.1.2.zip
+  sha256: c20b565253e0d04bb25ab7c0d1acfe3397e0c6f1915db2261ae8cc87a4d3d369
   compatibility:
     plugin_min: 0.11.0
     plugin_max_exclusive: 2.0.0
